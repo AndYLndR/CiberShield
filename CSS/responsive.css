@@ -19,15 +19,15 @@
      * pero el texto/grid no se estira en monitores muy anchos.
      */
     header {
-        padding: 20px max(100px, calc(50vw - 700px));
+        padding: 20px max(100px, calc(50vw - 700px)); /* padding vertical fijo + horizontal dinámico que limita el ancho del contenido */
     }
 
     section {
-        padding: 100px max(100px, calc(50vw - 700px));
+        padding: 100px max(100px, calc(50vw - 700px)); /* separación generosa en secciones para pantallas muy anchas */
     }
 
     .section2 {
-        padding: 120px max(100px, calc(50vw - 700px)) 40px;
+        padding: 120px max(100px, calc(50vw - 700px)) 40px; /* más espacio arriba que abajo para sección secundaria */
     }
 
     .contenido_01,
@@ -44,20 +44,20 @@
     .certs_detalle_section,
     .extra_section,
     footer {
-        padding-left:  max(100px, calc(50vw - 700px));
-        padding-right: max(100px, calc(50vw - 700px));
+        padding-left:  max(100px, calc(50vw - 700px)); /* padding izquierdo dinámico: mínimo 100px, crece en pantallas >1500px */
+        padding-right: max(100px, calc(50vw - 700px)); /* ídem para el lado derecho, manteniendo el contenido centrado */
     }
 
     /* Grids a 4 columnas donde caben */
-    .porque_item   { width: calc(25% - 18px); }
-    .servicio_card { width: calc(25% - 15px); }
+    .porque_item   { width: calc(25% - 18px); } /* 4 columnas descontando gaps */
+    .servicio_card { width: calc(25% - 15px); } /* 4 columnas con separación entre tarjetas */
 
     /* Tipografía escalada para pantallas grandes */
-    .contenido .tituloBox h2           { font-size: 5.5em; }
+    .contenido .tituloBox h2           { font-size: 5.5em; } /* título principal muy grande para monitores anchos */
     .section2 .contenido .tituloBox h2 { font-size: 5em; }
-    .cta_titulo                        { font-size: 3.8em; }
+    .cta_titulo                        { font-size: 3.8em; } /* CTA destacado con tamaño mayor al estándar */
     .seccion_titulo h2                 { font-size: 2.6em; }
-    .dato_num                          { font-size: 3.6em; }
+    .dato_num                          { font-size: 3.6em; } /* números de estadísticas más grandes y llamativos */
     .sobre_titulo                      { font-size: 4.2em; }
 }
 
@@ -68,7 +68,7 @@
 @media (max-width: 1024px) {
 
     /* Padding lateral reducido */
-    header    { padding: 18px 50px; }
+    header    { padding: 18px 50px; } /* padding horizontal reducido respecto a desktop grande */
     section   { padding: 100px 50px; }
     .section2 { padding: 110px 50px 40px; }
 
@@ -85,44 +85,44 @@
     .equipo_section,
     .certs_detalle_section,
     .extra_section {
-        padding-left: 50px;
+        padding-left: 50px; /* margen lateral fijo adaptado a ancho de tablet */
         padding-right: 50px;
     }
 
-    footer { padding: 50px 50px 0; }
+    footer { padding: 50px 50px 0; } /* sin padding inferior para que el borde del footer toque el fondo */
 
     /* Sobre nosotros hero */
-    .sobre_hero { padding: 140px 50px 50px; }
+    .sobre_hero { padding: 140px 50px 50px; } /* mayor padding superior para compensar el header fijo */
 
     /* ── Grids: 2 columnas ── */
-    .servicio_card { width: calc(50% - 10px); }
-    .porque_item   { width: calc(50% - 12px); }
+    .servicio_card { width: calc(50% - 10px); } /* pasa de 4 a 2 columnas en tablet */
+    .porque_item   { width: calc(50% - 12px); } /* ídem para items de la sección "por qué" */
 
-    .precios_grid { flex-wrap: wrap; }
+    .precios_grid { flex-wrap: wrap; } /* permite que las tarjetas de precio salten de línea */
     .precio_card  { width: calc(50% - 12px); }
 
-    .mvv_grid           { grid-template-columns: repeat(2, 1fr); }
+    .mvv_grid           { grid-template-columns: repeat(2, 1fr); } /* misión/visión/valores en 2 columnas */
     .equipo_grid        { grid-template-columns: repeat(2, 1fr); }
     .certs_detalle_grid { grid-template-columns: repeat(2, 1fr); }
     .extra_grid         { grid-template-columns: repeat(2, 1fr); }
 
     /* ── Proyectos ── */
-    .card { width: 360px; height: 290px; margin: 14px; }
+    .card { width: 360px; height: 290px; margin: 14px; } /* tamaño de card adaptado a tablet horizontal */
 
     /* ── Servicios detallados ── */
     .servicio_detalle       { gap: 24px; padding: 40px 0; }
-    .servicio_detalle_icon  { width: 70px; height: 70px; }
+    .servicio_detalle_icon  { width: 70px; height: 70px; } /* icono ligeramente reducido */
 
     /* ── Contacto ── */
     .contacto_layout { gap: 30px; }
     .emergencia_banner { padding: 14px 50px; }
 
     /* ── Footer: 2 columnas ── */
-    .footer_contenido { flex-wrap: wrap; gap: 24px; }
-    .footer_col       { flex: 1 1 calc(50% - 12px); }
+    .footer_contenido { flex-wrap: wrap; gap: 24px; } /* el footer se reorganiza en 2 columnas */
+    .footer_col       { flex: 1 1 calc(50% - 12px); } /* cada columna ocupa aproximadamente la mitad del footer */
 
     /* ── Tipografía ── */
-    .contenido .tituloBox h2           { font-size: 3.8em; }
+    .contenido .tituloBox h2           { font-size: 3.8em; } /* reducción progresiva del título principal */
     .section2 .contenido .tituloBox h2 { font-size: 3.5em; }
     .cta_titulo                        { font-size: 2.5em; }
     .sobre_titulo                      { font-size: 3em; }
@@ -136,14 +136,14 @@
 
     /* ── Header: comprimido y con salto de línea ── */
     header {
-        padding: 16px 24px;
-        flex-wrap: wrap;
-        gap: 10px;
+        padding: 16px 24px; /* padding muy reducido para ganar espacio vertical */
+        flex-wrap: wrap; /* permite que logo y nav se pongan en filas distintas si no caben */
+        gap: 10px; /* separación entre logo y nav cuando se apilan */
     }
 
-    header .navbar      { flex-wrap: wrap; }
+    header .navbar      { flex-wrap: wrap; } /* los ítems del nav también pueden saltar de línea */
     header .navbar li   { margin-left: 10px; }
-    header .navbar li a { font-size: 0.78em; padding: 8px 6px; }
+    header .navbar li a { font-size: 0.78em; padding: 8px 6px; } /* texto más pequeño y menos padding en enlaces */
 
     /* ── Hero y cabeceras ── */
     section   { padding: 120px 24px 60px; }
@@ -151,18 +151,18 @@
 
     /* ── Estadísticas: cuadrícula 2×2 ── */
     .contenido_01 {
-        flex-wrap: wrap;
+        flex-wrap: wrap; /* los datos se reorganizan en cuadrícula de 2×2 */
         padding: 40px 24px;
     }
 
     .dato {
-        flex: 1 1 50%;
-        border-right: none;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        flex: 1 1 50%; /* cada dato ocupa el 50% → 2 por fila */
+        border-right: none; /* se elimina el borde derecho que separa en desktop */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08); /* nuevo separador horizontal entre filas */
         padding: 28px 16px;
     }
 
-    .dato:nth-child(odd)           { border-right: 1px solid rgba(255, 255, 255, 0.08); }
+    .dato:nth-child(odd)           { border-right: 1px solid rgba(255, 255, 255, 0.08); } /* borde derecho solo en los impares (columna izquierda) */
     .dato:nth-last-child(-n + 2)   { border-bottom: none; }   /* última fila sin borde */
 
     /* ── Contenidos generales ── */
@@ -185,38 +185,38 @@
     footer { padding: 40px 24px 0; }
 
     /* ── Grids: 1 columna ── */
-    .servicio_card { width: 100%; min-width: unset; }
+    .servicio_card { width: 100%; min-width: unset; } /* tarjetas a ancho completo, anula cualquier min-width previo */
     .porque_item   { width: 100%; }
 
-    .precios_grid { flex-direction: column; align-items: center; }
-    .precio_card  { width: 100%; max-width: 500px; }
+    .precios_grid { flex-direction: column; align-items: center; } /* precios apilados verticalmente y centrados */
+    .precio_card  { width: 100%; max-width: 500px; } /* limita el ancho máximo para no quedar demasiado ancha */
 
-    .mvv_grid           { grid-template-columns: 1fr; }
-    .equipo_grid        { grid-template-columns: 1fr; max-width: 420px; margin: 40px auto 0; }
+    .mvv_grid           { grid-template-columns: 1fr; } /* una sola columna para misión/visión/valores */
+    .equipo_grid        { grid-template-columns: 1fr; max-width: 420px; margin: 40px auto 0; } /* equipo centrado con ancho máximo */
     .certs_detalle_grid { grid-template-columns: 1fr; }
     .extra_grid         { grid-template-columns: 1fr; }
 
     /* ── Servicios detallados: se apilan verticalmente ── */
-    .servicio_detalle     { flex-direction: column; gap: 16px; padding: 36px 0; }
-    .servicio_detalle_alt { flex-direction: column; }
+    .servicio_detalle     { flex-direction: column; gap: 16px; padding: 36px 0; } /* icono + texto en columna */
+    .servicio_detalle_alt { flex-direction: column; } /* variante alternada también se apila */
 
     /* ── Contacto: columna ── */
     .emergencia_banner { padding: 14px 24px; }
-    .contacto_layout   { flex-direction: column; gap: 28px; }
+    .contacto_layout   { flex-direction: column; gap: 28px; } /* formulario e info pasan a estar uno sobre otro */
     .contacto-page     { padding: 80px 24px 60px; }
-    .form-box          { padding: 30px 24px; flex: none; width: 100%; }
-    .form-fila         { flex-direction: column; gap: 0; }
+    .form-box          { padding: 30px 24px; flex: none; width: 100%; } /* formulario a ancho completo */
+    .form-fila         { flex-direction: column; gap: 0; } /* campos del formulario en columna */
 
     /* ── Proyectos ── */
     .ContProyectos { padding: 16px; }
-    .card          { width: 100%; max-width: 520px; height: 310px; margin: 14px auto; }
+    .card          { width: 100%; max-width: 520px; height: 310px; margin: 14px auto; } /* card centrada y a ancho completo */
 
     /* ── About ── */
     .sobre_hero  { padding: 120px 24px 40px; }
     .sobre_titulo { font-size: 2.6em; }
 
     /* ── Footer: columna ── */
-    .footer_contenido { flex-direction: column; }
+    .footer_contenido { flex-direction: column; } /* columnas del footer se apilan verticalmente */
     .footer_col       { flex: none; width: 100%; }
 
     /* ── Tipografía ── */
@@ -234,10 +234,10 @@
 
     /* ── Header compacto ── */
     header {
-        padding: 12px 20px;
+        padding: 12px 20px; /* padding mínimo para maximizar espacio de contenido */
     }
 
-    header .logo        { font-size: 1.2em; }
+    header .logo        { font-size: 1.2em; } /* logo reducido para que quepa junto al nav */
     header .navbar li   { margin-left: 8px; }
     header .navbar li a { font-size: 0.72em; padding: 4px 6px; }
 
@@ -247,8 +247,8 @@
 
     /* ── Stats: compactas ── */
     .contenido_01 { padding: 24px 20px; }
-    .dato         { padding: 20px 12px; }
-    .dato_num     { font-size: 2.2em; }
+    .dato         { padding: 20px 12px; } /* padding interno reducido en cada dato estadístico */
+    .dato_num     { font-size: 2.2em; } /* número más pequeño para caber en pantalla horizontal estrecha */
 
     /* ── Contenidos generales ── */
     .contenido_02,
@@ -270,7 +270,7 @@
     footer { padding: 30px 20px 0; }
 
     /* ── Proyectos ── */
-    .card { height: 260px; }
+    .card { height: 260px; } /* altura reducida para que la card no ocupe demasiado en pantalla pequeña */
 
     /* ── Precios ── */
     .precio_card { padding: 30px 22px; }
@@ -280,19 +280,19 @@
     .form-box      { padding: 24px 20px; }
 
     /* ── CTA ── */
-    .cta_banner { padding: 60px 20px; }
+    .cta_banner { padding: 60px 20px; } /* padding vertical generoso para que el CTA siga siendo llamativo */
 
     /* ── About ── */
     .sobre_hero  { padding: 100px 20px 36px; }
 
     /* ── Botones ── */
     .btn_primary,
-    .btn_secondary { padding: 10px 20px; font-size: 0.8em; }
+    .btn_secondary { padding: 10px 20px; font-size: 0.8em; } /* botones más compactos en móvil horizontal */
 
     /* ── Tipografía ── */
     .contenido .tituloBox h2           { font-size: 2.2em; }
     .section2 .contenido .tituloBox h2 { font-size: 2.4em; }
-    .contenido .tituloBox p            { font-size: 1.3em; }
+    .contenido .tituloBox p            { font-size: 1.3em; } /* subtítulo del hero ligeramente reducido */
     .cta_titulo                        { font-size: 1.8em; }
     .seccion_titulo h2                 { font-size: 1.7em; }
     .sobre_titulo                      { font-size: 2.2em; }
@@ -306,29 +306,29 @@
 
     /* ── Header: logo arriba, nav abajo ── */
     header {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: column; /* logo y nav en columna, uno encima del otro */
+        align-items: flex-start; /* alineados al borde izquierdo */
         padding: 14px 16px;
-        gap: 8px;
+        gap: 8px; /* separación mínima entre logo y nav */
     }
 
-    header .navbar      { flex-wrap: wrap; width: 100%; gap: 2px; }
+    header .navbar      { flex-wrap: wrap; width: 100%; gap: 2px; } /* nav ocupa todo el ancho disponible */
     header .navbar li   { margin-left: 0; margin-right: 6px; }
-    header .navbar li a { font-size: 0.68em; padding: 6px 8px; }
+    header .navbar li a { font-size: 0.68em; padding: 6px 8px; } /* enlaces del nav al tamaño mínimo legible */
 
     /* Submenú: se oculta en móvil pequeño */
-    header .navbar .submenu { display: none; }
+    header .navbar .submenu { display: none; } /* los submenús no son usables en pantallas tan pequeñas */
 
     /* ── Hero y cabeceras: más espacio arriba por header más alto ── */
-    section   { padding: 190px 16px 50px; }
+    section   { padding: 190px 16px 50px; } /* padding-top muy alto para compensar el header que ahora ocupa 2 filas */
     .section2 { padding: 150px 16px 24px; }
 
     /* ── Botones hero: apilados y a ancho completo ── */
-    .hero_botones { flex-direction: column; align-items: stretch; }
+    .hero_botones { flex-direction: column; align-items: stretch; } /* botones se apilan en columna ocupando todo el ancho */
 
     .btn_primary,
     .btn_secondary {
-        width: 100%;
+        width: 100%; /* botones a ancho completo para fácil pulsación táctil */
         text-align: center;
         font-size: 0.8em;
         padding: 12px 16px;
@@ -336,22 +336,22 @@
 
     /* ── Estadísticas: columna única ── */
     .contenido_01 {
-        flex-direction: column;
+        flex-direction: column; /* todos los datos en una sola columna */
         padding: 20px 16px;
     }
 
     .dato {
         flex: none;
-        width: 100%;
+        width: 100%; /* cada dato ocupa el 100% del ancho */
         border-right: none;
         border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         padding: 20px 16px;
     }
 
-    .dato:nth-child(odd)         { border-right: none; }
+    .dato:nth-child(odd)         { border-right: none; } /* anula el borde derecho que se añadía en tablet */
     .dato:nth-last-child(-n + 2) { border-bottom: 1px solid rgba(255, 255, 255, 0.08); } /* anula regla anterior */
-    .dato:last-child             { border-bottom: none; }
-    .dato_num                    { font-size: 2.6em; }
+    .dato:last-child             { border-bottom: none; } /* el último dato no lleva separador inferior */
+    .dato_num                    { font-size: 2.6em; } /* número algo mayor que en horizontal para aprovechar el ancho */
 
     /* ── Contenidos generales ── */
     .contenido_02,
@@ -366,28 +366,28 @@
     .equipo_section,
     .certs_detalle_section,
     .extra_section {
-        padding-left: 16px;
+        padding-left: 16px; /* padding mínimo de 16px para respetar zona segura táctil */
         padding-right: 16px;
     }
 
     footer { padding: 30px 16px 0; }
 
     /* ── Servicios detallados: ajuste de iconos ── */
-    .servicio_detalle_icon          { width: 56px; height: 56px; }
+    .servicio_detalle_icon          { width: 56px; height: 56px; } /* icono más pequeño para pantalla reducida */
     .servicio_detalle_icon ion-icon { font-size: 2em; }
     .servicio_detalle_contenido h3  { font-size: 1.1em; }
-    .servicio_detalle_desc          { font-size: 0.85em; }
+    .servicio_detalle_desc          { font-size: 0.85em; } /* descripción en tamaño mínimo legible */
 
     /* ── Proyectos: cards compactas ── */
     .ContProyectos { padding: 8px; }
-    .card          { height: 230px; max-width: 100%; margin: 10px 0; }
+    .card          { height: 230px; max-width: 100%; margin: 10px 0; } /* card a ancho completo sin margen lateral */
 
     /* ── Precios ── */
     .precio_card { padding: 28px 18px; }
 
     /* ── Contacto ── */
     .emergencia_banner {
-        flex-direction: column;
+        flex-direction: column; /* banner de emergencia en columna: icono/texto/botón apilados */
         text-align: center;
         padding: 12px 16px;
         gap: 6px;
@@ -395,25 +395,25 @@
     }
 
     .contacto-page      { padding: 60px 16px 40px; }
-    .contacto-titulo h1 { font-size: 1.9em; letter-spacing: 2px; }
+    .contacto-titulo h1 { font-size: 1.9em; letter-spacing: 2px; } /* título de contacto reducido con espaciado moderado */
     .form-box           { padding: 24px 16px; }
-    .btn-enviar         { font-size: 0.85em; letter-spacing: 2px; padding: 14px; }
+    .btn-enviar         { font-size: 0.85em; letter-spacing: 2px; padding: 14px; } /* botón de envío con buen área táctil */
 
     /* ── FAQ ── */
     .faq_pregunta    { padding: 16px; }
-    .faq_respuesta p { padding: 0 16px 16px; font-size: 0.82em; }
+    .faq_respuesta p { padding: 0 16px 16px; font-size: 0.82em; } /* texto de respuesta compacto */
 
     /* ── About ── */
     .sobre_hero  { padding: 120px 16px 30px; }
     .sobre_titulo { font-size: 2em; }
-    .sobre_intro  { font-size: 0.95em; }
+    .sobre_intro  { font-size: 0.95em; } /* intro ligeramente por debajo del tamaño base */
 
     /* ── Carrusel ── */
-    .Crr_Card { flex: 0 0 260px; padding: 20px 18px; }
+    .Crr_Card { flex: 0 0 260px; padding: 20px 18px; } /* tarjeta de carrusel con ancho fijo para deslizamiento horizontal */
 
     /* ── Certificaciones ── */
     .cert_logos { gap: 8px; }
-    .cert_badge { padding: 8px 14px; font-size: 0.78em; }
+    .cert_badge { padding: 8px 14px; font-size: 0.78em; } /* badges más compactos */
 
     /* ── Partners ── */
     .partners_logos { gap: 8px; }
@@ -423,14 +423,14 @@
     .cta_banner { padding: 50px 16px; }
 
     /* ── Footer ── */
-    .footer_contenido { gap: 20px; }
-    .footer_redes     { justify-content: flex-start; }
+    .footer_contenido { gap: 20px; } /* separación entre columnas del footer reducida */
+    .footer_redes     { justify-content: flex-start; } /* iconos de redes sociales alineados a la izquierda */
 
     /* ── Tipografía ── */
-    .contenido .tituloBox h2           { font-size: 1.9em; }
+    .contenido .tituloBox h2           { font-size: 1.9em; } /* título principal al tamaño mínimo del sistema */
     .section2 .contenido .tituloBox h2 { font-size: 2em; }
     .contenido .tituloBox p            { font-size: 1em; }
     .cta_titulo                        { font-size: 1.6em; }
     .seccion_titulo h2                 { font-size: 1.5em; }
-    .seccion_titulo p                  { font-size: 0.9em; }
+    .seccion_titulo p                  { font-size: 0.9em; } /* párrafo de apoyo al tamaño base reducido */
 }
