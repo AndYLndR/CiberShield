@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/responsive.css">
+    <link rel="icon" type="image/png" href="./IMG/cibershield_favicon.png">
+    <title>CiberShield — Contacto</title>
+</head>
+<body class="body_inicio2">
+    <header>
+        <a href="./inicio.html" class="logo">CiberShield</a>
+        <ul class="navbar">
+            <li>
+                <a href="./inicio.html" class="PrincipalActivo">Inicio</a>
+            </li>
+            <li  class="navbar_drop">
+                <a href="./nosotros.html">Sobre Nosotros</a>
+                <ul class="submenu">
+                    <li><a href="./trabaja.html">Trabaja con Nosotros</a></li>
+                    <li><a href="./partners.html">Partners</a></li>
+                </ul>
+            </li>
+            <li><a href="./servicios.html">Servicios</a></li>
+            <li><a href="./proyectos.html">Casos de Éxito</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </header>
+
+    <!-- EMERGENCIA 24/7 -->
+    <div class="emergencia_banner">
+        <ion-icon name="alert-circle-outline"></ion-icon>
+        <span>¿Sufres un incidente activo ahora mismo?</span>
+        <a href="tel:+34900123456" class="emergencia_tel">Llámanos: +34 900 123 456</a>
+        <span class="emergencia_sub">Línea de emergencias 24/7 — respuesta en menos de 1 hora</span>
+    </div>
+
+    <div class="contacto-page">
+        <div class="contacto-titulo">
+            <h1>Ponte en <span>Contacto</span></h1>
+            <p>¿Tienes alguna pregunta o propuesta? Escríbenos y te respondemos en menos de 24 horas.</p>
+        </div>
+
+        <!-- INFO + FORMULARIO -->
+        <div class="contacto_layout">
+
+            <!-- INFO EMPRESA -->
+            <div class="contacto_info">
+                <div class="info_bloque">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <div>
+                        <h4>Dirección</h4>
+                        <p>Calle Gran Vía, 42, 4º Planta<br>28013 Madrid, España</p>
+                    </div>
+                </div>
+                <div class="info_bloque">
+                    <ion-icon name="time-outline"></ion-icon>
+                    <div>
+                        <h4>Horario de atención</h4>
+                        <p>Lunes a Viernes: 9:00 – 19:00<br>SOC de incidentes: 24/7</p>
+                    </div>
+                </div>
+                <div class="info_bloque">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <div>
+                        <h4>Teléfono</h4>
+                        <p>+34 91 234 56 78<br><span style="color:#ef4444;font-size:0.85em;">Emergencias 24/7: +34 900 123 456</span></p>
+                    </div>
+                </div>
+                <div class="info_bloque">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contacto@cibershield.es<br>incidentes@cibershield.es</p>
+                    </div>
+                </div>
+
+                <!-- MAPA FAKE IFRAME -->
+                <div class="mapa_container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.154!2d-3.703!3d40.4201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42288f!2sGran%20V%C3%ADa%2C%20Madrid!5e0!3m2!1ses!2ses!4v1"
+                        width="100%" height="180" style="border:0; border-radius:10px; filter:grayscale(80%) invert(90%);"
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- FORMULARIO -->
+            <div class="form-box">
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label>Nombre</label>
+                        <input type="text" id="nombre" placeholder="Tu nombre">
+                    </div>
+                    <div class="form-grupo">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="tu@email.com">
+                    </div>
+                </div>
+
+                <div class="form-grupo">
+                    <label>Tipo de consulta</label>
+                    <select id="tipo_consulta" class="form-select">
+                        <option value="" disabled selected>Selecciona una opción...</option>
+                        <option value="auditoria">Solicitar auditoría</option>
+                        <option value="info">Información sobre servicios</option>
+                        <option value="incidente">Incidente activo</option>
+                        <option value="presupuesto">Solicitar presupuesto</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo">
+                    <label>Asunto</label>
+                    <input type="text" id="asunto" placeholder="Asunto del mensaje">
+                </div>
+
+                <div class="form-grupo">
+                    <label>Mensaje</label>
+                    <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <a class="btn-enviar" id="btnEnviar" href="#">
+                    <ion-icon name="send-outline"></ion-icon> Enviar mensaje
+                </a>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq_section">
+            <div class="seccion_titulo">
+                <h2>Preguntas frecuentes</h2>
+                <p>Respuestas rápidas a las dudas más comunes</p>
+            </div>
+            <div class="faq_lista">
+
+                <div class="faq_item" onclick="this.classList.toggle('faq_open')">
+                    <div class="faq_pregunta">
+                        <span>¿Cuánto tarda una auditoría de seguridad?</span>
+                        <ion-icon name="chevron-down-outline" class="faq_icono"></ion-icon>
+                    </div>
+                    <div class="faq_respuesta">
+                        <p>Depende del alcance. Una auditoría básica de red y aplicaciones para una pyme puede completarse en 1–2 semanas. Para infraestructuras más grandes o auditorías completas (red + endpoints + cloud + aplicaciones), el plazo habitual es de 3–4 semanas. Siempre establecemos plazos claros al inicio del proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" onclick="this.classList.toggle('faq_open')">
+                    <div class="faq_pregunta">
+                        <span>¿Trabajáis con pymes o solo con grandes empresas?</span>
+                        <ion-icon name="chevron-down-outline" class="faq_icono"></ion-icon>
+                    </div>
+                    <div class="faq_respuesta">
+                        <p>Trabajamos con todo tipo de empresas, desde autónomos y pymes hasta corporaciones multinacionales. Tenemos planes específicamente diseñados para empresas de menos de 50 empleados, adaptados en alcance y precio. Las pymes también son objetivo de los atacantes, y creemos que merecen el mismo nivel de protección.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" onclick="this.classList.toggle('faq_open')">
+                    <div class="faq_pregunta">
+                        <span>¿Tenéis contrato de permanencia?</span>
+                        <ion-icon name="chevron-down-outline" class="faq_icono"></ion-icon>
+                    </div>
+                    <div class="faq_respuesta">
+                        <p>No. Ninguno de nuestros contratos incluye cláusulas de permanencia. Puedes cancelar cualquier servicio recurrente con 30 días de preaviso. Confiamos en que los resultados sean suficiente razón para quedarse con nosotros, y los números lo demuestran: nuestra tasa de renovación supera el 94%.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" onclick="this.classList.toggle('faq_open')">
+                    <div class="faq_pregunta">
+                        <span>¿Qué pasa si detecto un incidente fuera del horario de oficina?</span>
+                        <ion-icon name="chevron-down-outline" class="faq_icono"></ion-icon>
+                    </div>
+                    <div class="faq_respuesta">
+                        <p>Para clientes con plan Profesional o Enterprise, nuestro SOC opera las 24 horas los 365 días del año. Si detectas algo sospechoso, llama a nuestra línea de emergencias (+34 900 123 456) y tendrás a un analista en línea en menos de 5 minutos. El tiempo de respuesta garantizado para contención es inferior a 1 hora.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer_contenido">
+            <div class="footer_col">
+                <a href="./inicio.html" class="logo">CiberShield</a>
+                <p class="footer_desc">Defendemos lo que has construido. Ciberseguridad profesional para empresas que no pueden permitirse un fallo.</p>
+            </div>
+            <div class="footer_col">
+                <h4 class="footer_titulo">Navegación</h4>
+                <ul class="footer_links">
+                    <li><a href="./inicio.html">Inicio</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./proyectos.html">Casos de éxito</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer_col">
+                <h4 class="footer_titulo">Contacto</h4>
+                <p class="footer_contacto">contacto@cibershield.es</p>
+                <p class="footer_contacto">+34 91 234 56 78</p>
+                <ul class="footer_redes">
+                    <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="logo-github"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="mail-open-outline"></ion-icon></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_bottom"><p>&copy; 2026 CiberShield. Todos los derechos reservados.</p></div>
+    </footer>
+
+    <script>
+        // FAQ accordion
+        document.querySelectorAll('.faq_item').forEach(item => {
+            item.addEventListener('click', () => {
+                document.querySelectorAll('.faq_item').forEach(other => {
+                    if (other !== item) other.classList.remove('faq_open');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/responsive.css">
+    <link rel="icon" type="image/png" href="./IMG/cibershield_favicon.png">
+    <title>CiberShield — Servicios de Ciberseguridad</title>
+</head>
+<body>
+    <header>
+        <a href="./inicio.html" class="logo">CiberShield</a>
+        <ul class="navbar">
+            <li>
+                <a href="./inicio.html" >Inicio</a>
+            </li>
+            <li  class="navbar_drop">
+                <a href="./nosotros.html">Sobre Nosotros</a>
+                <ul class="submenu">
+                    <li><a href="./trabaja.html">Trabaja con Nosotros</a></li>
+                    <li><a href="./partners.html">Partners</a></li>
+                </ul>
+            </li>
+            <li><a href="./servicios.html" class="PrincipalActivo">Servicios</a></li>
+            <li><a href="./proyectos.html">Casos de Éxito</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </header>
+    <div class="section2" >
+        <div class="contenido">
+            <div class="tituloBox">
+                <h2>Nuestros</h2>
+                <h2><span>Servicios</span></h2>
+                <p class="frase" style="font-size:1.1em;">Soluciones de ciberseguridad profesionales y a medida para cada necesidad empresarial.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- BLOQUE INTRODUCTORIO -->
+    <div class="servicios_intro">
+        <div class="seccion_titulo">
+            <h2>Protección integral para tu empresa</h2>
+            <p>Cada servicio está diseñado para cubrir una capa crítica de tu seguridad</p>
+        </div>
+    </div>
+
+    <!-- SERVICIOS DETALLADOS -->
+    <div class="servicios_detalle_container">
+
+        <!-- Auditoría -->
+        <div class="servicio_detalle">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="shield-checkmark-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>Auditoría de Seguridad</h3>
+                <p class="servicio_detalle_desc">Analizamos tu infraestructura en profundidad para detectar vulnerabilidades antes de que lo haga un atacante. Cubrimos red, aplicaciones web y endpoints.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">Análisis de red</span>
+                    <span class="tag">Aplicaciones web</span>
+                    <span class="tag">Endpoints</span>
+                    <span class="tag">Active Directory</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="time-outline"></ion-icon> Duración: 1–3 semanas</span>
+                    <span><ion-icon name="document-outline"></ion-icon> Entrega: Informe ejecutivo + Informe técnico</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pentesting -->
+        <div class="servicio_detalle servicio_detalle_alt">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="bug-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>Pentesting</h3>
+                <p class="servicio_detalle_desc">Simulamos ataques reales y controlados contra tus sistemas para descubrir brechas explotables. Disponible en tres modalidades según el nivel de información compartida.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">Caja negra</span>
+                    <span class="tag">Caja gris</span>
+                    <span class="tag">Caja blanca</span>
+                    <span class="tag">Red Team</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="shield-outline"></ion-icon> Normativa: OWASP, PTES, OSSTMM</span>
+                    <span><ion-icon name="document-outline"></ion-icon> Diferencia con auditoría: explotación activa de vulnerabilidades</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOC -->
+        <div class="servicio_detalle">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="eye-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>SOC Gestionado 24/7</h3>
+                <p class="servicio_detalle_desc">Nuestro Centro de Operaciones de Seguridad monitoriza tu infraestructura de forma continua, detectando y respondiendo a amenazas en tiempo real.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">SIEM</span>
+                    <span class="tag">EDR</span>
+                    <span class="tag">Threat Hunting</span>
+                    <span class="tag">Incident Response</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="flash-outline"></ion-icon> Tiempo de respuesta: &lt; 1 hora</span>
+                    <span><ion-icon name="time-outline"></ion-icon> Disponibilidad: 365 días / 24 horas</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cloud -->
+        <div class="servicio_detalle servicio_detalle_alt">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="cloud-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>Seguridad en la Nube</h3>
+                <p class="servicio_detalle_desc">Auditamos y reforzamos tus entornos cloud en AWS, Azure y GCP. Aplicamos benchmarks de seguridad reconocidos para proteger configuraciones, datos y accesos.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">AWS</span>
+                    <span class="tag">Azure</span>
+                    <span class="tag">GCP</span>
+                    <span class="tag">CIS Benchmarks</span>
+                    <span class="tag">IAM Review</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="shield-outline"></ion-icon> Estándar: CIS Cloud Foundations Benchmark</span>
+                    <span><ion-icon name="document-outline"></ion-icon> Entrega: Roadmap de remediación priorizado</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Formación -->
+        <div class="servicio_detalle">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="people-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>Formación y Concienciación</h3>
+                <p class="servicio_detalle_desc">El factor humano es la principal puerta de entrada de los atacantes. Formamos a tu equipo con talleres prácticos, phishing simulado y materiales personalizados.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">Phishing simulado</span>
+                    <span class="tag">Talleres presenciales</span>
+                    <span class="tag">Formación online</span>
+                    <span class="tag">Certificado de asistencia</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="people-outline"></ion-icon> Modalidad: Presencial u online</span>
+                    <span><ion-icon name="ribbon-outline"></ion-icon> Incluye: Certificado oficial de formación</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cumplimiento -->
+        <div class="servicio_detalle servicio_detalle_alt">
+            <div class="servicio_detalle_icon">
+                <ion-icon name="document-text-outline"></ion-icon>
+            </div>
+            <div class="servicio_detalle_contenido">
+                <h3>Cumplimiento Normativo</h3>
+                <p class="servicio_detalle_desc">Te guiamos en el proceso de adecuación a las normativas vigentes. Desde el análisis de brechas hasta la implantación de controles y preparación para auditoría.</p>
+                <div class="servicio_detalle_tags">
+                    <span class="tag">RGPD</span>
+                    <span class="tag">ENS</span>
+                    <span class="tag">NIS2</span>
+                    <span class="tag">ISO 27001</span>
+                    <span class="tag">PCI-DSS</span>
+                </div>
+                <div class="servicio_detalle_meta">
+                    <span><ion-icon name="checkmark-circle-outline"></ion-icon> GAP Analysis incluido</span>
+                    <span><ion-icon name="ribbon-outline"></ion-icon> Acompañamiento hasta certificación</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PLANES DE PRECIOS -->
+    <div class="precios_section">
+        <div class="seccion_titulo">
+            <h2>Planes y Precios</h2>
+            <p>Elige el nivel de protección que tu empresa necesita</p>
+        </div>
+        <div class="precios_grid">
+
+            <div class="precio_card">
+                <div class="precio_header">
+                    <h3>Básico</h3>
+                    <p class="precio_sub">Ideal para pymes y autónomos</p>
+                    <p class="precio_num">desde <span>890€</span>/mes</p>
+                </div>
+                <ul class="precio_features">
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Auditoría de seguridad anual</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Monitorización básica 8x5</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Informe mensual de amenazas</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> 1 taller de concienciación/año</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Soporte por email y teléfono</li>
+                    <li class="precio_no"><ion-icon name="close-outline"></ion-icon> SOC 24/7</li>
+                    <li class="precio_no"><ion-icon name="close-outline"></ion-icon> Pentesting incluido</li>
+                </ul>
+                <a href="./contacto.html" class="btn_secondary precio_btn">Solicitar información</a>
+            </div>
+
+            <div class="precio_card precio_destacado">
+                <div class="precio_badge_top">Más popular</div>
+                <div class="precio_header">
+                    <h3>Profesional</h3>
+                    <p class="precio_sub">Para empresas en crecimiento</p>
+                    <p class="precio_num">desde <span>2.400€</span>/mes</p>
+                </div>
+                <ul class="precio_features">
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Auditoría de seguridad semestral</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> SOC gestionado 24/7</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Pentesting anual (caja gris)</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Formación trimestral al equipo</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Respuesta a incidentes incluida</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Cumplimiento RGPD y ENS</li>
+                    <li class="precio_no"><ion-icon name="close-outline"></ion-icon> Seguridad cloud multi-entorno</li>
+                </ul>
+                <a href="./contacto.html" class="btn_primary precio_btn">Solicitar información</a>
+            </div>
+
+            <div class="precio_card">
+                <div class="precio_header">
+                    <h3>Enterprise</h3>
+                    <p class="precio_sub">Protección total para grandes cuentas</p>
+                    <p class="precio_num"><span>A medida</span></p>
+                </div>
+                <ul class="precio_features">
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Todo lo del plan Profesional</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> CISO virtual dedicado</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Pentesting continuo (Red Team)</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Seguridad cloud multi-entorno</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> ISO 27001 / NIS2 acompañamiento</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> SLA garantizado &lt; 30 min</li>
+                    <li><ion-icon name="checkmark-outline"></ion-icon> Gestor de cuenta dedicado</li>
+                </ul>
+                <a href="./contacto.html" class="btn_secondary precio_btn">Contactar ventas</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="cta_banner">
+        <div class="cta_contenido">
+            <p class="cta_sub">¿No sabes qué plan necesitas?</p>
+            <h2 class="cta_titulo">Cuéntanos tu caso y te <span>asesoramos</span> gratis.</h2>
+            <a href="./contacto.html" class="btn_primary">Hablar con un experto</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_contenido">
+            <div class="footer_col">
+                <a href="./inicio.html" class="logo">CiberShield</a>
+                <p class="footer_desc">Defendemos lo que has construido. Ciberseguridad profesional para empresas que no pueden permitirse un fallo.</p>
+            </div>
+            <div class="footer_col">
+                <h4 class="footer_titulo">Navegación</h4>
+                <ul class="footer_links">
+                    <li><a href="./inicio.html">Inicio</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./proyectos.html">Casos de éxito</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer_col">
+                <h4 class="footer_titulo">Contacto</h4>
+                <p class="footer_contacto">contacto@cibershield.es</p>
+                <p class="footer_contacto">+34 91 234 56 78</p>
+                <ul class="footer_redes">
+                    <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="logo-github"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="mail-open-outline"></ion-icon></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_bottom"><p>&copy; 2026 CiberShield. Todos los derechos reservados.</p></div>
+    </footer>
+</body>
+</html>
